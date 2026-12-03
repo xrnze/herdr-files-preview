@@ -1,0 +1,11 @@
+Herdr Files Preview
+
+The Files mod and layout are adapted from Herdr App 0.1.18:
+https://github.com/herdrdev/herdr-app/tree/v0.1.18
+
+The upstream code is licensed under the Apache License, Version 2.0.
+This distribution changes the Files mod to render Markdown, display images,
+and show Go indentation on Windows. The layout references the renamed mod.
+
+The file, folder, and chevron icons are from Lucide. See LICENSE-Lucide.txt.
+This is an independent add-on and is not an official Herdr release.
